@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables & Secrets
+.env
+key.json
+*.pem
+*.p12
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Test/Utility Scripts (Excluded per user request)
+check-folder.js
+check-quota.js
+list-models.js
+test-gemini-31.js
+test-ids.js
